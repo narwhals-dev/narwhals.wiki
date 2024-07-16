@@ -20,4 +20,4 @@ git reset --hard upstream/main
    bump the version.
 5. Open a pull request, and merge
 6. Go to the latest release in https://github.com/narwhals-dev/narwhals/releases, and paste in the release notes which you copied in
-   step 1.
+   step 1. Delete the item related to the "bump version to" PR
