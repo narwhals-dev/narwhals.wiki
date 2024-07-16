@@ -10,15 +10,6 @@ git fetch upstream
 git reset --hard upstream/main
 ```
 
-## Integration tests
-
-Please check that the [scikit-lego](https://github.com/koaning/scikit-lego) test suite passes, with `narwhals` installed from your local folder. You can check that it's using the right Narwhals by, in your `scikit-lego` folder, running:
-```
-import narwhals
-print(narwhals.__file__)
-```
-and check that it points to your local folder.
-
 ## Release process
 
 1. Copy the release notes: go to https://github.com/narwhals-dev/narwhals/releases, click "edit" on the latest (draft) release notes,
