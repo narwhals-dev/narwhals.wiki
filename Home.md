@@ -18,6 +18,7 @@ git reset --hard upstream/main
 3. Make a new `bump-version` branch: `git checkout -b bump-version`
 4. Run `python utils/bump_version.py patch`. Replace `'patch'` with either `'minor'` or `'major', depending on by how much you want to
    bump the version.
-5. Open a pull request, and merge
+5. Open a pull request, set its label to "release" and merge.
 6. Go to the latest release in https://github.com/narwhals-dev/narwhals/releases, and paste in the release notes which you copied in
-   step 1. Delete the item related to the "bump version to" PR
+   step 1. 
+7. Delete the item related to the "bump version to" PR. If you set the label mentioned on step 5, this should not be needed.
