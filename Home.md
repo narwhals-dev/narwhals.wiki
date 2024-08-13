@@ -23,3 +23,6 @@ git reset --hard upstream/main
    - if the latest Polars release is 4.0.1 and the latest Narwhals release is 3.4.5, you should bump Narwhals to 4.0.0
 5. Go to the latest release in https://github.com/narwhals-dev/narwhals/releases, and paste in the release notes which you copied in
    step 1. 
+
+NOTE: if you see a message like `bypassed rule violations`, don't worry about it - we block people from creating tags (as they
+trigger releases) so if you see it, it's because you have permission to bypass that rule 😇 
