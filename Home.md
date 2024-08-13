@@ -1,5 +1,9 @@
 # Release process
 
+## Pre-requisites
+
+In order for this process to work, you should clone Narwhals locally using ssh.
+
 ## Fetch the latest changes
 
 After you've merged everything you'd like to include, please make sure you're up-to-date with
