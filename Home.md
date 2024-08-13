@@ -17,6 +17,9 @@ git reset --hard upstream/main
 2. Make sure that `bump-version` branch doesn't appear in https://github.com/narwhals-dev/narwhals/branches - if it does, delete it.
 3. Make a new `bump-version` branch: `git checkout -b bump-version`
 4. Run `python utils/bump_version.py patch`. Replace `'patch'` with either `'minor'` or `'major'`, depending on by how much you want to
-   bump the version.
+   bump the version. In general, we try to mirror Polars release for major and minor versions, but not for patch versions - so:
+   - if the latest Polars release is 3.4.2 and the latest Narwhals release is 3.3.4, you should bump Narwhals to 3.4.0
+   - if the latest Polars release is 3.4.2 and the latest Narwhals release is 3.4.5, you should bump Narwhals to 3.4.6
+   - if the latest Polars release is 4.0.1 and the latest Narwhals release is 3.4.5, you should bump Narwhals to 4.0.0
 5. Go to the latest release in https://github.com/narwhals-dev/narwhals/releases, and paste in the release notes which you copied in
    step 1. 
