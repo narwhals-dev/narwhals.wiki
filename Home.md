@@ -4,6 +4,17 @@
 
 In order for this process to work, you should clone Narwhals locally using ssh.
 
+Then, run verify that you see the following output if you run `git remote get-url upstream`:
+```console
+$ git remote get-url upstream
+git@github.com:narwhals-dev/narwhals.git
+```
+
+If not, then you should first do
+```
+$ git remote add upstream git@github.com:narwhals-dev/narwhals.git
+```
+
 ## Fetch the latest changes
 
 After you've merged everything you'd like to include, please make sure you're up-to-date with
