@@ -11,7 +11,7 @@ git@github.com:narwhals-dev/narwhals.git
 ```
 
 If not, then you should first do
-```
+```console
 $ git remote add upstream git@github.com:narwhals-dev/narwhals.git
 ```
 
