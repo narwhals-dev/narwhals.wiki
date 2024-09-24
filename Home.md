@@ -11,8 +11,8 @@ git@github.com:narwhals-dev/narwhals.git
 ```
 
 If not, then you should first do
-```console
-$ git remote add upstream git@github.com:narwhals-dev/narwhals.git
+```bash
+git remote add upstream git@github.com:narwhals-dev/narwhals.git
 ```
 
 ## Fetch the latest changes
