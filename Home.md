@@ -37,7 +37,7 @@ git reset --hard upstream/main
    - if the latest Polars release is 3.4.2 and the latest Narwhals release is 3.4.5, you should bump Narwhals to 3.4.6
    - if the latest Polars release is 4.0.1 and the latest Narwhals release is 3.4.5, you should bump Narwhals to 4.0.0
 5. Open a pull request from `bump-version` to `main`. To do this, go to https://github.com/narwhals-dev/narwhals/pulls, click
-  "new pull request", and open a pull request from `bump-version` to `main`
+  "new pull request", and open a pull request from `bump-version` to `main`. Set the "release" label.
 6. Go to the latest published release in https://github.com/narwhals-dev/narwhals/releases, and paste in the release notes which you copied in
    step 1. Amend the title to be of the form `"Narhwals v<version goes here>"`, e.g. `Narwhals v3.1.4`. **Do not click "publish"**: GitHub Actions will automatically publish (and sign) the release notes as part of CI, all you need to do is paste in the auto-generated release notes.
 
