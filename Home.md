@@ -38,8 +38,7 @@ git reset --hard upstream/main
    - if the latest Polars release is 4.0.1 and the latest Narwhals release is 3.4.5, you should bump Narwhals to 4.0.0
 5. Open a pull request from `bump-version` to `main`. To do this, go to https://github.com/narwhals-dev/narwhals/pulls, click
   "new pull request", and open a pull request from `bump-version` to `main`. Set the "release" label.
-6. Go to the latest published release in https://github.com/narwhals-dev/narwhals/releases, and paste in the release notes which you copied in
-   step 1. Amend the title to be of the form `"Narhwals v<version goes here>"`, e.g. `Narwhals v3.1.4`. **Do not click "publish" on the "Narwhals Unreleased" notes**.
+6. Go to the latest published release in https://github.com/narwhals-dev/narwhals/releases. You will probably see "Narwhals Unreleased" in draft (with full release notes), and something like v3.1.4 as published (without any release notes). Copy the "Narwhals Unreleased" release notes into the v3.1.4 release notes, and amend the title to be of the form `"Narhwals v<version goes here>"`, e.g. `Narwhals v3.1.4`. **Do not click "publish" on the "Narwhals Unreleased" notes**.
 
 NOTE: if you see a message like `bypassed rule violations`, don't worry about it - we block people from creating tags (as they
 trigger releases) so if you see it, it's because you have permission to bypass that rule 😇 
