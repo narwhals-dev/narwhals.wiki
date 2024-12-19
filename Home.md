@@ -39,7 +39,7 @@ git reset --hard upstream/main
 5. Open a pull request from `bump-version` to `main`. To do this, go to https://github.com/narwhals-dev/narwhals/pulls, click
   "new pull request", and open a pull request from `bump-version` to `main`. Set the "release" label.
 6. Go to the latest published release in https://github.com/narwhals-dev/narwhals/releases, and paste in the release notes which you copied in
-   step 1. Amend the title to be of the form `"Narhwals v<version goes here>"`, e.g. `Narwhals v3.1.4`. **Do not click "publish"**: GitHub Actions will automatically publish (and sign) the release notes as part of CI, all you need to do is paste in the auto-generated release notes.
+   step 1. Amend the title to be of the form `"Narhwals v<version goes here>"`, e.g. `Narwhals v3.1.4`. **Do not click "publish" on the "Narwhals Unreleased" notes**.
 
 NOTE: if you see a message like `bypassed rule violations`, don't worry about it - we block people from creating tags (as they
 trigger releases) so if you see it, it's because you have permission to bypass that rule 😇 
