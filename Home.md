@@ -28,7 +28,7 @@ git reset --hard upstream/main
 ## Release process
 
 1. Copy/fixup the release notes: go to https://github.com/narwhals-dev/narwhals/releases, click "edit" on the latest (draft) release notes.
-   If anything needs fixing up, you can do so now. Once you're done, copy all the content, and paste it somewhere. You'll need this later.
+   If anything needs fixing up (e.g. adding missing labels to closed pull requests), you can do so now. Once you're done, copy all the content, and paste it somewhere. You'll need this later.
 2. Make sure that `bump-version` branch doesn't appear in https://github.com/narwhals-dev/narwhals/branches - if it does, delete it.
 3. Make a new `bump-version` branch: `git checkout -b bump-version`
 4. Run `python utils/bump_version.py patch`. Replace `'patch'` with either `'minor'` or `'major'`, depending on by how much you want to
