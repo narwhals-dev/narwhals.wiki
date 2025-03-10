@@ -39,8 +39,8 @@ git reset --hard upstream/main
 6. Open a pull request from `bump-version` to `main`. To do this, go to https://github.com/narwhals-dev/narwhals/pulls, click
   "new pull request", and open a pull request from `bump-version` to `main`. Set the "release" label.
 7. Wait a few minutes, until a new release appears in https://github.com/narwhals-dev/narwhals/releases with empty release notes.
-8. Go to the latest release in https://github.com/narwhals-dev/narwhals/releases (the one without any release notes). You should see something like "Narwhals Unreleased" in draft (with full release notes), and something like v3.1.4 as published (without any release notes). Copy the "Narwhals Unreleased" release notes into the v3.1.4 release notes, and amend the title to be of the form `"Narhwals v<version goes here>"`, e.g. `Narwhals v3.1.4`. **Do not click "publish" on the "Narwhals Unreleased" notes**.
-9. After you've published the release notes, merge the PR from `bump-version` to `main`.
+8. Go to the latest release in https://github.com/narwhals-dev/narwhals/releases (the one without any release notes). You should see something like "Narwhals Unreleased" in draft (with full release notes), and something like v3.1.4 as published (without any release notes). Copy the "Narwhals Unreleased" release notes into the v3.1.4 release notes, and amend the title to be of the form `"Narhwals v<version goes here>"`, e.g. `Narwhals v3.1.4`. **Do not click "publish" on the "Narwhals Unreleased" notes**. You should instead see a button that says "Update release notes" - press that.
+9. After you've updated the release notes, merge the PR from `bump-version` to `main`.
 
 NOTE: if you see a message like `bypassed rule violations`, don't worry about it - we block people from creating tags (as they
 trigger releases) so if you see it, it's because you have permission to bypass that rule 😇 
